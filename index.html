@@ -1,22 +1,156 @@
-<!doctype html>
-<html lang="tr">
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Hat IPTV Player - Gizlilik Politikası ,İletişim ve Kullanım Koşulları</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hat IPTV Player - Privacy Policy, Contact & Terms of Use</title>
+
   <style>
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.6;color:#111;background:#f7f7fb;padding:30px}
-    .container{max-width:900px;margin:0 auto;background:#fff;padding:28px;border-radius:12px;box-shadow:0 8px 30px rgba(20,20,50,0.06)}
-    h1{font-size:28px;margin-bottom:6px}
-    h2{font-size:18px;margin-top:22px}
-    p, li{font-size:15px}
-    code{background:#efefef;padding:2px 6px;border-radius:6px}
-    footer{margin-top:26px;font-size:13px;color:#555}
-    a.inline{color:#0b67ff;text-decoration:none}
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+      line-height: 1.6;
+      color: #111;
+      background: #f7f7fb;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(20,20,50,0.06);
+    }
+
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 22px; }
+    p, li { font-size: 15px; }
+
+    footer {
+      margin-top: 26px;
+      font-size: 13px;
+      color: #555;
+    }
+
+    a.inline { color: #0b67ff; text-decoration: none; }
+
+    .language-selector {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 24px;
+    }
+
+    .language-selector select {
+      padding: 9px 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .contact-box {
+      margin-top: 20px;
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      max-width: 360px;
+      font-family: system-ui;
+      background: #f9f9f9;
+    }
+
+    .contact-box h3 {
+      margin: 0 0 12px;
+      font-size: 16px;
+    }
+
+    .contact-box p {
+      margin: 6px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 12px; }
+      .container { padding: 20px; }
+      h1 { font-size: 24px; }
+    }
   </style>
 </head>
+
 <body>
-  <div class="container">
+<div class="container">
+
+  <div class="language-selector">
+    <select id="languageSelect" aria-label="Select language" onchange="changeLanguage(this.value)">
+      <option value="en" selected>English</option>
+      <option value="tr">Türkçe</option>
+    </select>
+  </div>
+
+  <div id="content">
+
+    <h1>Hat IPTV Player — Privacy Policy</h1>
+    <p><strong>Last Updated:</strong> September 28, 2025</p>
+
+    <p>Hat IPTV Player respects your privacy. This policy explains what information the application collects, how it is used, and under what circumstances it may be shared.</p>
+
+    <h2>1. Scope of the Application</h2>
+    <p>Hat IPTV Player is designed solely to play IPTV connections (URLs/playlists) provided by users. The application does not provide, store, or distribute any content. Users are responsible for using their own services. All copyright-related and legal responsibilities concerning the content belong entirely to the user.</p>
+
+    <h2>2. Data Collection</h2>
+    <ul>
+      <li>The application <strong>does not collect any personal information</strong> (such as names, email addresses, or phone numbers).</li>
+      <li>IPTV addresses and playlists entered by users are <strong>not sent to any server</strong>; they are used only on the user's own device for playback.</li>
+      <li>The application is a simple, ad-free player that does not collect data in the background.</li>
+    </ul>
+
+    <h2>3. Data Storage and Sharing</h2>
+    <p>Since Hat IPTV Player does not collect personal data, there is no personal information to share with third parties. The application does not store user data on servers or send it to any third-party service.</p>
+
+    <h2>4. Advertising and Analytics</h2>
+    <p>The application contains <strong>no advertisements</strong> and does not use analytics services that track user behavior (such as Firebase Analytics, Google Analytics, Sentry, etc.).</p>
+
+    <h2>5. Security</h2>
+    <p>Although no user data is collected, we recommend keeping your device settings up to date and using trusted networks to help protect your playlists and network connections. Streams and their content are accessed by users through their own connections and are not monitored by the application. Therefore, users are solely responsible for content access and copyright compliance.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The application does not knowingly collect personal information from children under the age of 13, and no special data processing is carried out for children. However, parents are advised to supervise children's access to online content.</p>
+
+    <h2>7. User Rights and Contact</h2>
+    <p>If you have any questions about this policy or a privacy-related request, please contact us:</p>
+
+    <p><strong>Email:</strong> <a href="mailto:hanaydeveloper@proton.me" class="inline">hanaydeveloper@proton.me</a></p>
+
+    <div class="contact-box">
+      <h3>Contact</h3>
+      <p>
+        <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#25D366">
+          <path d="M20.52 3.48A11.95 11.95 0 0012 0C5.373 0 0 5.373 0 12c0 2.12.552 4.09 1.512 5.84L0 24l6.35-1.66A11.947 11.947 0 0012 24c6.627 0 12-5.373 12-12 0-3.18-1.236-6.18-3.48-8.52zm-8.52 18c-1.92 0-3.72-.504-5.28-1.392l-.376-.224-3.77.986.994-3.676-.24-.38A9.962 9.962 0 012 12c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10zm5.31-7.44c-.288-.144-1.704-.84-1.968-.936-.264-.096-.456-.144-.648.144-.192.288-.744.936-.912 1.128-.168.192-.336.216-.624.072-.288-.144-1.216-.448-2.312-1.428-.856-.76-1.432-1.7-1.6-1.992-.168-.288-.018-.444.126-.588.13-.13.288-.336.432-.504.144-.168.192-.288.288-.48.096-.192.048-.36-.024-.504-.072-.144-.648-1.56-.888-2.136-.232-.564-.472-.48-.648-.48-.168 0-.36-.024-.552-.024s-.504.072-.768.36c-.264.288-1.008.984-1.008 2.4 0 1.416 1.032 2.784 1.176 2.976.144.192 2.04 3.12 4.944 4.368.69.297 1.228.474 1.646.606.691.216 1.32.186 1.816.114.555-.084 1.704-.696 1.944-1.368.24-.672.24-1.248.168-1.368-.072-.12-.264-.192-.552-.336z"/>
+        </svg>
+        <a href="https://wa.me/17052021006" style="text-decoration:none;color:#25D366;">+1 705 202 1006</a>
+      </p>
+    </div>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>This privacy policy may be updated from time to time. In the event of significant changes, we will update the "Last Updated" date on this page. Users are encouraged to review this page periodically.</p>
+
+    <footer>
+      <p>Hat IPTV Player is a simple, ad-free IPTV player.</p>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+const translations = {
+  en: document.getElementById('content').innerHTML,
+
+  tr: `
     <h1>Hat IPTV Player — Gizlilik Politikası</h1>
     <p><strong>Güncellendi:</strong> 28 Eylül 2025</p>
 
@@ -48,12 +182,9 @@
     <p>Eğer bu politika hakkında bir sorunuz veya gizlilikle ilgili bir talebiniz varsa bizimle iletişime geçin:</p>
     <p><strong>E-posta:</strong> <a href="mailto:hanaydeveloper@proton.me" class="inline">hanaydeveloper@proton.me</a></p>
 
-    <!-- İkonlu İletişim Bloğu -->
-    <div style="margin-top:20px;padding:16px;border:1px solid #ddd;border-radius:10px;max-width:360px;font-family:system-ui;background:#f9f9f9;">
-      <h3 style="margin:0 0 12px 0;font-size:16px;">İletişim</h3>
-      <p style="margin:6px 0;display:flex;align-items:center;gap:8px;">
-
-        <!-- WhatsApp Ikon -->
+    <div class="contact-box">
+      <h3>İletişim</h3>
+      <p>
         <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#25D366">
           <path d="M20.52 3.48A11.95 11.95 0 0012 0C5.373 0 0 5.373 0 12c0 2.12.552 4.09 1.512 5.84L0 24l6.35-1.66A11.947 11.947 0 0012 24c6.627 0 12-5.373 12-12 0-3.18-1.236-6.18-3.48-8.52zm-8.52 18c-1.92 0-3.72-.504-5.28-1.392l-.376-.224-3.77.986.994-3.676-.24-.38A9.962 9.962 0 012 12c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10zm5.31-7.44c-.288-.144-1.704-.84-1.968-.936-.264-.096-.456-.144-.648.144-.192.288-.744.936-.912 1.128-.168.192-.336.216-.624.072-.288-.144-1.216-.448-2.312-1.428-.856-.76-1.432-1.7-1.6-1.992-.168-.288-.018-.444.126-.588.13-.13.288-.336.432-.504.144-.168.192-.288.288-.48.096-.192.048-.36-.024-.504-.072-.144-.648-1.56-.888-2.136-.232-.564-.472-.48-.648-.48-.168 0-.36-.024-.552-.024s-.504.072-.768.36c-.264.288-1.008.984-1.008 2.4 0 1.416 1.032 2.784 1.176 2.976.144.192 2.04 3.12 4.944 4.368.69.297 1.228.474 1.646.606.691.216 1.32.186 1.816.114.555-.084 1.704-.696 1.944-1.368.24-.672.24-1.248.168-1.368-.072-.12-.264-.192-.552-.336z"/>
         </svg>
@@ -67,6 +198,19 @@
     <footer>
       <p>Hat IPTV Player, basit ve reklam içermeyen bir IPTV oynatıcıdır.</p>
     </footer>
-  </div>
+  `
+};
+
+function changeLanguage(lang) {
+  document.getElementById('content').innerHTML = translations[lang];
+  document.documentElement.lang = lang;
+  document.title = lang === 'en'
+    ? 'Hat IPTV Player - Privacy Policy, Contact & Terms of Use'
+    : 'Hat IPTV Player - Gizlilik Politikası, İletişim ve Kullanım Koşulları';
+}
+
+// English is displayed by default.
+</script>
+
 </body>
 </html>
